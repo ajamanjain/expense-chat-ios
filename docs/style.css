@@ -1,0 +1,11 @@
+html, body { height: 100%; margin: 0; }
+
+body {
+  background: var(--aic-ground);
+  color: var(--aic-ink);
+  font: 17px/1.5 system-ui, sans-serif;
+}
+
+#outside { max-width: 32em; margin: 0 auto; padding: 48px 20px; }
+
+aiconnect-chat { display: block; --aic-inline-height: 100dvh; }
